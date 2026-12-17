@@ -1,4 +1,4 @@
-package net.kubeworks.comm.otel;
+package net.kubeworks.beproduct.otel;
 
 import io.opentelemetry.api.common.AttributeKey;
 import io.opentelemetry.sdk.trace.ReadableSpan;
